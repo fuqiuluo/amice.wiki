@@ -12,8 +12,8 @@ Welcome to the amice wiki!
 | AMICE_STRING_STACK_ALLOC       | (beta) 控制解密字符串的内存分配方式：<br/>• `true` —— 将解密的字符串分配到栈上；<br/>• `false` —— 将解密的字符串分配到堆上。<br/>  备注：栈分配模式下仅支持 `lazy` 解密时机！            | false |
 | AMICE_STRING_INLINE_DECRYPT_FN | 控制是否内联解密函数：<br/>• `true` ——内联解密函数；<br/>• `false` —— 不内联解密函数。                                                                   | false |
 
-## 间接调用
+## 间接指令
 
 | 变量名                            | 说明                                                                                                                             | 默认值   |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
-| AMICE_REDIRECT_CALL | 是否启用间接调用：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | true |
+| AMICE_REDIRECT_BRANCH | 是否启用间接指令：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | true |
