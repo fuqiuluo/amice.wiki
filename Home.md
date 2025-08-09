@@ -32,7 +32,7 @@ Welcome to the amice wiki!
 - `dummy_block` —— 在无条件跳转（`br label`）转换为`indirectbr`时，插入一个或多个虚假的基本块（dummy block），执行 1~3 条无意义的计算指令（如空加法、位运算等），再跳转至真实目标块；
 - `chained_dummy_blocks` —— 增强 `dummy_block`，支持插入多个连续的虚假块，形成跳转链，显著增加控制流复杂度; 
 - `encrypt_block_index` —— 加密基本块在跳转表的下标;
-- `dummy_junk` —— 虚假块里面塞垃圾代码;
+- `dummy_junk` —— 虚假块里面塞干扰性指令;
 
 ## 切割基本块
 
