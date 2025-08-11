@@ -42,4 +42,11 @@ Welcome to the amice wiki!
 | AMICE_SPLIT_BASIC_BLOCK | 是否启用切割基本块：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
 | AMICE_SPLIT_BASIC_BLOCk_NUMS | 切割基本块次数 | 3 |
 
+# `switch`降级
+
+| 变量名                            | 说明                                                                                                                             | 默认值   |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
+| AMICE_LOWER_SWITCH | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
+| AMICE_LOWER_SWITCH_WITH_DUMMY_CODE | 是否开启降级后插入无效代码（开启可能无法通过模块校验导致`-O1`等编译失败） | false |
+
 
