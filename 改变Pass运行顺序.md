@@ -71,3 +71,17 @@ JSON 示例：TODO
 - 覆盖优先级
   - AMICE_PASS_PRIORITY_OVERRIDE="StringEncryption=1200,IndirectBranch=500"
   - 同样支持分号作为分隔符："A=1200;B=500"
+
+## 不同Pass的名称与默认优先级
+
+因为可能随着更新而改变名称或优先级的数值，wiki这里同步更新不即使，这里给出一段源代码（如有需要自行翻阅源代码）:
+
+```rust
+#[amice(priority = 800, name = "IndirectBranch")]
+#[derive(Default)]
+pub struct IndirectBranch {
+    enable: bool,
+    flags: IndirectBranchFlags,
+    xor_key: Option<[u32; 4]>,
+}
+```
