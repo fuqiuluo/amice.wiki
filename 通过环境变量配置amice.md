@@ -62,3 +62,13 @@ Welcome to the amice wiki!
 | AMICE_FLATTEN | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
 | AMICE_FLATTEN_FIX_STACK | 是否在混淆后执行`fixStack`修复phi | true |
 | AMICE_FLATTEN_LOWER_SWITCH | 是否自动降级switch | true |
+
+## MBA
+
+| 变量名                            | 说明                                                                                                                             | 默认值   |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
+| AMICE_MBA | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
+| AMICE_MBA_AUX_COUNT |  | `2` |
+| AMICE_MBA_REWRITE_OPS |  | `24` |
+| AMICE_MBA_REWRITE_DEPTH |  | `3` |
+| AMICE_MBA_ALLOC_AUX_PARAMS_IN_GLOBAL |  | false |
