@@ -72,3 +72,4 @@ Welcome to the amice wiki!
 | AMICE_MBA_REWRITE_OPS |  | `24` |
 | AMICE_MBA_REWRITE_DEPTH |  | `3` |
 | AMICE_MBA_ALLOC_AUX_PARAMS_IN_GLOBAL |  | false |
+| AMICE_MBA_FIX_STACK | | false |
