@@ -73,3 +73,11 @@ Welcome to the amice wiki!
 | AMICE_MBA_REWRITE_DEPTH |  | `3` |
 | AMICE_MBA_ALLOC_AUX_PARAMS_IN_GLOBAL |  | false |
 | AMICE_MBA_FIX_STACK | | false |
+
+## BogusControlFlow
+
+| 变量名                            | 说明                                                                                                                             | 默认值   |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
+| AMICE_BOGUS_CONTROL_FLOW | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
+| AMICE_BOGUS_CONTROL_FLOW_PROB |  | `80` |
+| AMICE_BOGUS_CONTROL_FLOW_LOOPS |  | `1` |
