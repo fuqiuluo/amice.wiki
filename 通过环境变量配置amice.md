@@ -62,7 +62,7 @@ Welcome to the amice wiki!
 | AMICE_FLATTEN | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
 | AMICE_FLATTEN_FIX_STACK | 是否在混淆后执行`fixStack`修复phi | true |
 | AMICE_FLATTEN_LOWER_SWITCH | 是否自动降级switch | true |
-| AMICE_FLATTEN_LOOP_COUNT | 循环次数 | 1 |
+| AMICE_FLATTEN_LOOP_COUNT | 循环次数（最好小于等于7） | 1 |
 | AMICE_FLATTEN_MODE | 混淆模式：<br/>• `basic` —— 基本的；<br/>• `dominator` —— 支配树加强版; | `basic` |
 
 ## MBA
