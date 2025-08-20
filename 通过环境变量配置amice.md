@@ -62,22 +62,24 @@ Welcome to the amice wiki!
 | AMICE_FLATTEN | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
 | AMICE_FLATTEN_FIX_STACK | 是否在混淆后执行`fixStack`修复phi | true |
 | AMICE_FLATTEN_LOWER_SWITCH | 是否自动降级switch | true |
+| AMICE_FLATTEN_LOOP_COUNT | 循环次数 | 1 |
+| AMICE_FLATTEN_MODE | 混淆模式：<br/>• `basic` —— 基本的；<br/>• `dominator` —— 支配树加强版; | `basic` |
 
 ## MBA
 
 | 变量名                            | 说明                                                                                                                             | 默认值   |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
 | AMICE_MBA | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
-| AMICE_MBA_AUX_COUNT |  | `2` |
+| AMICE_MBA_AUX_COUNT | 算术混淆辅助变量个数 | `2` |
 | AMICE_MBA_REWRITE_OPS |  | `24` |
 | AMICE_MBA_REWRITE_DEPTH |  | `3` |
-| AMICE_MBA_ALLOC_AUX_PARAMS_IN_GLOBAL |  | false |
-| AMICE_MBA_FIX_STACK | | false |
+| AMICE_MBA_ALLOC_AUX_PARAMS_IN_GLOBAL | 是否将辅助变量分配到全局变量 | false |
+| AMICE_MBA_FIX_STACK | 混淆后执行`fixStack` | false |
 
 ## BogusControlFlow
 
 | 变量名                            | 说明                                                                                                                             | 默认值   |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
 | AMICE_BOGUS_CONTROL_FLOW | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
-| AMICE_BOGUS_CONTROL_FLOW_PROB |  | `80` |
-| AMICE_BOGUS_CONTROL_FLOW_LOOPS |  | `1` |
+| AMICE_BOGUS_CONTROL_FLOW_PROB | 混淆概率 | `80` |
+| AMICE_BOGUS_CONTROL_FLOW_LOOPS | 循环执行次数 | `1` |
