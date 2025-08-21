@@ -84,3 +84,11 @@ Welcome to the amice wiki!
 | AMICE_BOGUS_CONTROL_FLOW | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
 | AMICE_BOGUS_CONTROL_FLOW_PROB | 混淆概率 | `80` |
 | AMICE_BOGUS_CONTROL_FLOW_LOOPS | 循环执行次数 | `1` |
+
+## 函数包装
+
+| 变量名                            | 说明                                                                                                                             | 默认值   |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------|
+| AMICE_FUNCTION_WRAPPER | 是否开启：<br/>• `true` —— 启用；<br/>• `false` —— 关闭; | false |
+| AMICE_FUNCTION_WRAPPER_PROBABILITY | 混淆概率 | `80` |
+| AMICE_FUNCTION_WRAPPER_TIMES | 循环执行次数 | `1` |
