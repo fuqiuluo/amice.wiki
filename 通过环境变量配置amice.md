@@ -64,6 +64,7 @@ Welcome to the amice wiki!
 | AMICE_FLATTEN_LOWER_SWITCH | 是否自动降级switch | true |
 | AMICE_FLATTEN_LOOP_COUNT | 循环次数（最好小于等于7） | 1 |
 | AMICE_FLATTEN_MODE | 混淆模式：<br/>• `basic` —— 基本的；<br/>• `dominator` —— 支配树加强版; | `basic` |
+| AMICE_FLATTEN_ALWAYS_INLINE | 是否把`dominator`模式的更新`key_array`的函数给inline了 | false |
 
 ## MBA
 
