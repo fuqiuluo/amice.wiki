@@ -67,7 +67,6 @@ export LD_LIBRARY_PATH="/home/fuqiuluo/下载/linux-x86-refs_heads_main-clang-r5
 ```bash
 /home/fuqiuluo/android-kernel/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android21-clang \
   -fpass-plugin=../target/release/libamice.so \
-  -Xclang -load -Xclang ../target/release/libamice.so \
   test1.c -o test_ndk
 ```
 
